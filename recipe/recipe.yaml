@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ada-cpp
-  version: "0.59.0"
+  version: "0.60.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://github.com/Krande/adacpp/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 1583f0be6a474a3d7d6ac0a55b3925c657628dd46261773dc48843bfb9d22c5a
+    sha256: f0978fad50674758e8c3ec91839188cadca1fa15fea454be999a8c41f4cc4a56
     patches:
       # src/render asks find_package(Python 3.12) although nothing in it needs 3.12, which fails
       # the python 3.11 builds; lower it to adacpp's requires-python floor.
